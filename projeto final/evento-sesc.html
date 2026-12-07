@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natal no Sesc Paço da Liberdade | Natal em Curitiba</title>
+    <meta name="description" content="Natal no Sesc Paço da Liberdade, de 1º a 7 de dezembro de 2026, com entrada gratuita na Praça Generoso Marques, 189.">
+    <meta name="author" content="Matias Marcelo Yapura">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos/site.css">
+</head>
+<body>
+    <header class="topo">
+        <div class="topo-interno">
+            <a class="marca" href="index.html"><img src="imagens/logo-natal-curitiba.webp" alt="Natal de Curitiba" width="52" height="52"></a>
+            <button id="menu" type="button" aria-controls="navegacao" aria-expanded="false" aria-label="Abrir menu">
+                <span class="hamburguer" aria-hidden="true"></span>
+            </button>
+            <nav class="navegacao" id="navegacao" aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="passeios.html">Passeios</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="visita.html">Visita</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <article class="ficha">
+            <p class="voltar"><a href="eventos.html">Voltar aos eventos</a></p>
+            <header class="ficha-topo">
+                <img src="imagens/eventos/sesc-paco.webp" alt="Paço da Liberdade à noite, com a fachada coberta por uma projeção colorida." width="586" height="400">
+                <div>
+                    <p class="selo">Entrada gratuita</p>
+                    <h1>Natal no Sesc Paço da Liberdade</h1>
+                    <p class="chamada">Sete sessões de Os Guardiões do Acreditar, com projeção na fachada.</p>
+                </div>
+            </header>
+            <dl class="dados">
+                <div><dt>Quando</dt><dd>1º de dezembro de 2026, às 20h, até 7 de dezembro de 2026, às 21h</dd></div>
+                <div><dt>Onde</dt><dd>Paço da Liberdade. Praça Generoso Marques, 189.</dd></div>
+                <div><dt>Entrada</dt><dd>Gratuita</dd></div>
+                <div><dt>Formato</dt><dd>Presencial</dd></div>
+            </dl>
+            <h2>Mapa</h2>
+            <div class="mapa">
+                <iframe title="Mapa do Paço da Liberdade, Praça Generoso Marques, 189" src="https://maps.google.com/maps?q=Pra%C3%A7a%20Generoso%20Marques%2C%20189%2C%20Curitiba&amp;hl=pt-BR&amp;z=16&amp;output=embed" width="600" height="320" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <h2>O que acontece</h2>
+            <div class="texto">
+                <p>Joia arquitetônica do Centro de Curitiba, o Sesc Paço da Liberdade, na Praça Generoso Marques, está em processo de restauração, mas nem por isso ficará de fora da programação do Natal de Curitiba. A fachada em art nouveau do edifício histórico será novamente transformada em cenário para um espetáculo que combina projeções de imagens, música, iluminação e a participação de artistas.</p>
+                <p>O espetáculo Os Guardiões do Acreditar, nova produção da Labirinto Produções, terá sete sessões, de 1º a 7 de dezembro. As projeções ocuparão a fachada do Paço da Liberdade, enquanto artistas estarão nas janelas e em frente ao edifício, em uma apresentação que integra arquitetura, tecnologia e arte.</p>
+                <p class="credito">A programação do Natal no Paço é uma realização do Sesc-PR, com apoio da Prefeitura de Curitiba. Divulgação do Instituto Municipal de Turismo.</p>
+            </div>
+            <p class="ligacoes"><a href="passeios.html#sesc">Ver o passeio</a><a href="eventos.html">Voltar aos eventos</a></p>
+        </article>
+    </main>
+    <footer class="rodape">
+        <p>&copy; <span id="anoatual"></span> Matias Marcelo Yapura | Paraná, Brasil</p>
+        <p id="ultimaModificacao"></p>
+        <p><a href="referencias.html">Referências</a></p>
+    </footer>
+    <script src="scripts/menu.js" defer></script>
+    <script src="scripts/obterdatas.js" defer></script>
+</body>
+</html>

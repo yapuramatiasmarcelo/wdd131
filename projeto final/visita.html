@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visita | Natal em Curitiba</title>
+    <meta name="description" content="Informações práticas para visitar os passeios natalinos em Curitiba: como chegar e horário.">
+    <meta name="author" content="Matias Marcelo Yapura">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos/site.css">
+</head>
+<body>
+    <header class="topo">
+        <div class="topo-interno">
+            <a class="marca" href="index.html"><img src="imagens/logo-natal-curitiba.webp" alt="Natal de Curitiba" width="52" height="52"></a>
+            <button id="menu" type="button" aria-controls="navegacao" aria-expanded="false" aria-label="Abrir menu">
+                <span class="hamburguer" aria-hidden="true"></span>
+            </button>
+            <nav class="navegacao" id="navegacao" aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="passeios.html">Passeios</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="visita.html" aria-current="page">Visita</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <h1>Visita</h1>
+        <p class="introducao">Antes de sair, escolha o ponto e confira o horário de 2026.</p>
+        <div class="atracoes">
+            <article class="atracao" id="como-chegar">
+                <h2>Como chegar</h2>
+                <p class="grupo">No centro</p>
+                <p>Um ônibus até o centro e uma caminhada curta ligam estes quatro pontos.</p>
+                <ul class="pontos">
+                    <li>
+                        <h3><a href="evento-catedral.html">Catedral de Luz Ademicon</a></h3>
+                        <p>Rua Barão do Serro Azul, 31, Praça Tiradentes.</p>
+                    </li>
+                    <li>
+                        <h3><a href="evento-palacio.html">Palácio Avenida</a></h3>
+                        <p>Avenida Luiz Xavier, 11, Rua XV de Novembro.</p>
+                    </li>
+                    <li>
+                        <h3><a href="evento-sesc.html">Sesc Paço da Liberdade</a></h3>
+                        <p>Praça Generoso Marques, 189.</p>
+                    </li>
+                    <li>
+                        <h3><a href="evento-condor.html">Passeio Público</a></h3>
+                        <p>Parque Passeio Público, 335.</p>
+                    </li>
+                </ul>
+                <p class="grupo">Fora do centro</p>
+                <p>Estes dois pontos pedem um deslocamento maior.</p>
+                <ul class="pontos">
+                    <li>
+                        <h3><a href="evento-tangua.html">Parque Tanguá</a></h3>
+                        <p>Rua Oswaldo Maciel, 97.</p>
+                    </li>
+                    <li>
+                        <h3><a href="evento-disney.html">Disney Celebra</a></h3>
+                        <p>Centro de Eventos Positivo, Parque Barigui. Rodovia BR-277 Curitiba-Ponta Grossa, 2518.</p>
+                    </li>
+                </ul>
+            </article>
+            <article class="atracao" id="horario">
+                <h2>Horário de visita</h2>
+                <p>A lista segue a data de início.</p>
+                <ul class="agenda">
+                    <li>
+                        <h3><a href="evento-catedral.html">Catedral de Luz Ademicon</a></h3>
+                        <p>25 de novembro, às 20h, até 4 de dezembro, às 23h. Entrada gratuita.</p>
+                    </li>
+                    <li>
+                        <h3><a href="evento-condor.html">Natal Condor no Passeio Público</a></h3>
+                        <p>28 de novembro, às 10h, até 23 de dezembro, às 20h. Entrada gratuita.</p>
+                    </li>
+                    <li>
+                        <h3><a href="evento-disney.html">Disney Celebra e Parque de Natal da Disney</a></h3>
+                        <p>1º de dezembro, às 10h, até 23 de dezembro, às 22h. O espetáculo tem ingressos.</p>
+                    </li>
+                    <li>
+                        <h3><a href="evento-sesc.html">Natal no Sesc Paço da Liberdade</a></h3>
+                        <p>1º de dezembro, às 20h, até 7 de dezembro, às 21h. Entrada gratuita.</p>
+                    </li>
+                    <li>
+                        <h3><a href="evento-palacio.html">Natal Bradesco Palácio Avenida - Encantares</a></h3>
+                        <p>11 de dezembro, às 20h15, até 20 de dezembro, às 21h15. Entrada gratuita.</p>
+                    </li>
+                    <li>
+                        <h3><a href="evento-tangua.html">Natal Apoteótico no Parque Tanguá</a></h3>
+                        <p>17 de dezembro, às 19h30, até 23 de dezembro, às 20h30. Entrada gratuita.</p>
+                    </li>
+                </ul>
+            </article>
+        </div>
+
+        <section class="secao" aria-labelledby="avaliar">
+            <h2 id="avaliar">Avalie um evento</h2>
+            <p class="introducao">A avaliação fica guardada neste navegador.</p>
+            <form id="avaliacao-evento">
+                <div class="campo">
+                    <label for="evento">Nome do evento (obrigatório)</label>
+                    <select id="evento" name="evento" required>
+                        <option value="" disabled selected>Selecione um evento...</option>
+                    </select>
+                </div>
+                <fieldset>
+                    <legend>Classificação Geral (obrigatório)</legend>
+                    <div class="classificacao-opcoes">
+                        <div class="opcao-nota">
+                            <input type="radio" id="nota-1" name="nota" value="1" required>
+                            <span class="estrelas" aria-hidden="true">☆</span>
+                            <label for="nota-1">1 de 5</label>
+                        </div>
+                        <div class="opcao-nota">
+                            <input type="radio" id="nota-2" name="nota" value="2">
+                            <span class="estrelas" aria-hidden="true">☆☆</span>
+                            <label for="nota-2">2 de 5</label>
+                        </div>
+                        <div class="opcao-nota">
+                            <input type="radio" id="nota-3" name="nota" value="3">
+                            <span class="estrelas" aria-hidden="true">☆☆☆</span>
+                            <label for="nota-3">3 de 5</label>
+                        </div>
+                        <div class="opcao-nota">
+                            <input type="radio" id="nota-4" name="nota" value="4">
+                            <span class="estrelas" aria-hidden="true">☆☆☆☆</span>
+                            <label for="nota-4">4 de 5</label>
+                        </div>
+                        <div class="opcao-nota">
+                            <input type="radio" id="nota-5" name="nota" value="5">
+                            <span class="estrelas" aria-hidden="true">☆☆☆☆☆</span>
+                            <label for="nota-5">5 de 5</label>
+                        </div>
+                    </div>
+                </fieldset>
+                <div class="campo">
+                    <label for="avaliacao-escrita">Avaliação Escrita (opcional)</label>
+                    <textarea id="avaliacao-escrita" name="avaliacao" rows="4"></textarea>
+                </div>
+                <div class="campo">
+                    <label for="usuario">Nome de Usuário (opcional)</label>
+                    <input type="text" id="usuario" name="usuario" autocomplete="nickname">
+                </div>
+                <button class="convite" type="submit">Enviar avaliação</button>
+            </form>
+            <div id="resumo-avaliacao" class="resumo" hidden></div>
+        </section>
+
+        <p class="aviso">Data, horário e tipo de entrada devem ser confirmados na programação oficial.</p>
+    </main>
+    <footer class="rodape">
+        <p>&copy; <span id="anoatual"></span> Matias Marcelo Yapura | Paraná, Brasil</p>
+        <p id="ultimaModificacao"></p>
+        <p><a href="referencias.html">Referências</a></p>
+    </footer>
+    <script src="scripts/menu.js" defer></script>
+    <script src="scripts/obterdatas.js" defer></script>
+    <script src="scripts/visita.js" defer></script>
+</body>
+</html>

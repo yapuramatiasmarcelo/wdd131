@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Referências | Natal em Curitiba</title>
+    <meta name="description" content="As informações do guia Natal em Curitiba foram retiradas do site oficial da Prefeitura de Curitiba.">
+    <meta name="author" content="Matias Marcelo Yapura">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos/site.css">
+</head>
+<body>
+    <header class="topo">
+        <div class="topo-interno">
+            <a class="marca" href="index.html"><img src="imagens/logo-natal-curitiba.webp" alt="Natal de Curitiba" width="52" height="52"></a>
+            <button id="menu" type="button" aria-controls="navegacao" aria-expanded="false" aria-label="Abrir menu">
+                <span class="hamburguer" aria-hidden="true"></span>
+            </button>
+            <nav class="navegacao" id="navegacao" aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="passeios.html">Passeios</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="visita.html">Visita</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <h1>Referências</h1>
+        <p class="introducao">As informações deste guia foram retiradas do site oficial do Natal de Curitiba, da Prefeitura de Curitiba.</p>
+        <div class="atracoes">
+            <article class="atracao">
+                <h2>Prefeitura de Curitiba</h2>
+                <p>Datas, horários, endereços, tipo de entrada, textos, logótipo e fotos das atrações.</p>
+                <p><a href="https://natal.curitiba.pr.gov.br/">https://natal.curitiba.pr.gov.br/</a></p>
+            </article>
+            <article class="atracao">
+                <h2>Google Fonts</h2>
+                <p>Fontes usadas no visual do site.</p>
+                <ul class="fontes">
+                    <li><a href="https://fonts.google.com/specimen/Lora">Lora</a></li>
+                    <li><a href="https://fonts.google.com/specimen/Source+Sans+3">Source Sans 3</a></li>
+                </ul>
+            </article>
+        </div>
+    </main>
+    <footer class="rodape">
+        <p>&copy; <span id="anoatual"></span> Matias Marcelo Yapura | Paraná, Brasil</p>
+        <p id="ultimaModificacao"></p>
+        <p><a href="referencias.html" aria-current="page">Referências</a></p>
+    </footer>
+    <script src="scripts/menu.js" defer></script>
+    <script src="scripts/obterdatas.js" defer></script>
+</body>
+</html>

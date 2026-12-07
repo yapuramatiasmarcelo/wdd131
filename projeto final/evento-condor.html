@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natal Condor no Passeio Público | Natal em Curitiba</title>
+    <meta name="description" content="Natal Condor no Passeio Público, de 28 de novembro a 23 de dezembro de 2026, com entrada gratuita no Parque Passeio Público, 335.">
+    <meta name="author" content="Matias Marcelo Yapura">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos/site.css">
+</head>
+<body>
+    <header class="topo">
+        <div class="topo-interno">
+            <a class="marca" href="index.html"><img src="imagens/logo-natal-curitiba.webp" alt="Natal de Curitiba" width="52" height="52"></a>
+            <button id="menu" type="button" aria-controls="navegacao" aria-expanded="false" aria-label="Abrir menu">
+                <span class="hamburguer" aria-hidden="true"></span>
+            </button>
+            <nav class="navegacao" id="navegacao" aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="passeios.html">Passeios</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="visita.html">Visita</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <article class="ficha">
+            <p class="voltar"><a href="eventos.html">Voltar aos eventos</a></p>
+            <header class="ficha-topo">
+                <img src="imagens/eventos/passeio-publico.webp" alt="Palco do Natal Condor com artistas e várias capivaras de fantasia." width="587" height="400">
+                <div>
+                    <p class="selo">Entrada gratuita</p>
+                    <h1>Natal Condor no Passeio Público</h1>
+                    <p class="chamada">Carrossel, Casa do Papai Noel e o espetáculo da Família Capivara.</p>
+                </div>
+            </header>
+            <dl class="dados">
+                <div><dt>Quando</dt><dd>28 de novembro de 2026, às 10h, até 23 de dezembro de 2026, às 20h</dd></div>
+                <div><dt>Onde</dt><dd>Passeio Público. Parque Passeio Público, 335.</dd></div>
+                <div><dt>Entrada</dt><dd>Gratuita</dd></div>
+                <div><dt>Formato</dt><dd>Presencial</dd></div>
+            </dl>
+            <h2>Mapa</h2>
+            <div class="mapa">
+                <iframe title="Mapa do Passeio Público" src="https://maps.google.com/maps?q=Parque%20Passeio%20P%C3%BAblico%2C%20335%2C%20Curitiba&amp;hl=pt-BR&amp;z=16&amp;output=embed" width="600" height="320" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <h2>O que acontece</h2>
+            <div class="texto">
+                <p>O Natal no Passeio Público volta a transformar o parque mais antigo de Curitiba em um cenário natalino, com atrações como o tradicional carrossel veneziano, a Casa do Papai Noel, a decoração luminosa e o espetáculo Um Sonho de Natal na Ilha das Ilusões, uma produção da Fundação Cultural de Curitiba.</p>
+                <p>A peça, estrelada pela Família Capivara, este ano ganha novos integrantes: o vovô e a vovó capivara se juntam ao pai, à mãe, ao filho e à filha em uma aventura de Natal que combina música, dança e mensagens de fraternidade, união e sonhos. Uma árvore de luz de 15 metros de altura e a decoração com microlâmpadas nos portais do Passeio Público completam a ambientação natalina.</p>
+                <p>A programação inclui ainda performances teatrais da Regina Vogue Produções, que acontecem no fim da tarde, antes do espetáculo principal, de sexta a domingo e, na última semana (21 a 23 de dezembro), de segunda a quarta-feira.</p>
+                <p class="credito">A programação do Passeio Público é uma realização da Prefeitura de Curitiba com patrocínio exclusivo da Rede Condor. Divulgação do Instituto Municipal de Turismo.</p>
+            </div>
+            <p class="ligacoes"><a href="passeios.html#condor">Ver o passeio</a><a href="eventos.html">Voltar aos eventos</a></p>
+        </article>
+    </main>
+    <footer class="rodape">
+        <p>&copy; <span id="anoatual"></span> Matias Marcelo Yapura | Paraná, Brasil</p>
+        <p id="ultimaModificacao"></p>
+        <p><a href="referencias.html">Referências</a></p>
+    </footer>
+    <script src="scripts/menu.js" defer></script>
+    <script src="scripts/obterdatas.js" defer></script>
+</body>
+</html>
